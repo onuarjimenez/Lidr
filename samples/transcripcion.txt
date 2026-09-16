@@ -1,0 +1,71 @@
+TRANSCRIPCION - Reunion de levantamiento de requisitos
+Cliente: Cooperativa de Ahorro y Credito Andina
+Fecha: 10 de septiembre de 2026
+Asistentes: Gerente de Operaciones (cliente), Jefe de TI (cliente), Delivery Manager, Arquitecto
+
+[00:02] GERENTE DE OPERACIONES: Gracias por venir. El problema que tenemos es que todo el
+proceso de solicitud de credito de consumo sigue siendo en papel. El socio llega a la agencia,
+llena un formulario, el asesor lo digita en el core, y despues pasa fisicamente a comite. Entre
+que entra la solicitud y sale la respuesta pueden pasar cinco o seis dias habiles.
+
+[00:05] DELIVERY MANAGER: Cual seria el objetivo en tiempo?
+
+[00:05] GERENTE DE OPERACIONES: Idealmente respuesta el mismo dia para montos bajos. Digamos
+hasta cinco mil dolares que sea automatico. Por encima de eso que siga yendo a comite, pero que
+el comite lo vea en pantalla, no en papel.
+
+[00:08] JEFE DE TI: Tenemos un core bancario propietario, con un API REST que ya expusimos el
+ano pasado. Consulta de socio, saldos, productos vigentes. Escritura no, escritura todavia va por
+un proceso batch nocturno.
+
+[00:10] ARQUITECTO: Entonces el desembolso no seria en linea.
+
+[00:10] JEFE DE TI: Correcto, el desembolso queda en el batch. Lo que necesitamos en linea es la
+solicitud, la evaluacion y la aprobacion.
+
+[00:13] GERENTE DE OPERACIONES: Tambien necesitamos que el socio pueda iniciar la solicitud
+desde el celular, sin ir a la agencia. Con su cedula y una foto. Y que suba el respaldo de
+ingresos, rol de pagos o RUC si es independiente.
+
+[00:16] DELIVERY MANAGER: Validan la identidad contra algun servicio externo?
+
+[00:16] JEFE DE TI: Hoy no. Nos gustaria. Estamos conversando con un proveedor pero no hay
+contrato firmado todavia.
+
+[00:19] GERENTE DE OPERACIONES: Sobre la evaluacion, tenemos una politica de credito en un
+documento de Word, con reglas de scoring. Capacidad de pago, historial en el buro, antiguedad
+como socio. Eso hoy lo aplica el analista a mano con una hoja de Excel.
+
+[00:22] ARQUITECTO: Esas reglas cambian con frecuencia?
+
+[00:22] GERENTE DE OPERACIONES: Dos o tres veces al ano, cuando el consejo las revisa. Y ahi es
+un problema, porque hay que avisarle a todos los analistas y siempre alguno sigue usando el
+Excel viejo.
+
+[00:25] JEFE DE TI: El buro de credito si tiene integracion, la usamos desde hace anos. Es un
+servicio SOAP, un poco antiguo pero funciona.
+
+[00:28] GERENTE DE OPERACIONES: Y necesitamos reportes. El consejo pide mensualmente colocacion
+por agencia, por producto, tasa de aprobacion, mora temprana. Hoy eso lo arma una persona a mano
+y le toma tres dias.
+
+[00:31] DELIVERY MANAGER: Cuantas agencias y cuantos usuarios?
+
+[00:31] JEFE DE TI: Veintitres agencias, unos ciento ochenta usuarios entre asesores, analistas
+y jefes de agencia. Mas los miembros del comite, que son siete.
+
+[00:34] GERENTE DE OPERACIONES: Ah, y somos entidad regulada. La Superintendencia nos pide
+trazabilidad de quien aprobo que y cuando. Eso tiene que quedar registrado y ser inalterable.
+
+[00:37] DELIVERY MANAGER: Hay alguna fecha objetivo?
+
+[00:37] GERENTE DE OPERACIONES: El consejo quiere verlo funcionando antes de cierre de ano.
+Estamos en septiembre.
+
+[00:39] JEFE DE TI: Y tenemos que desplegar on-premise. Politica interna, nada en nube publica
+por ahora. Tenemos VMware y un cluster de Kubernetes que montamos el ano pasado pero que casi no
+usamos.
+
+[00:42] GERENTE DE OPERACIONES: Una cosa mas. El asesor en agencia deberia poder seguir
+ingresando solicitudes por el, para el socio que llega sin celular. No podemos dejar fuera a la
+gente mayor.
