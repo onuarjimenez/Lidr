@@ -1,0 +1,29 @@
+[project]
+name = "estimador-sesiones"
+version = "0.1.0"
+description = "Estimador conversacional con memoria y adjuntos"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "httpx",
+    "jinja2>=3.1",
+    "pydantic>=2",
+    "openai>=1.0.0",
+    "sqlalchemy[asyncio]>=2.0",
+    "asyncpg>=0.29",
+    "pgvector>=0.3",
+    "alembic>=1.13",
+    "tiktoken>=0.7.0",
+    "pypdf",
+    "python-docx",
+    "python-multipart",
+    "pydantic-settings",
+    "python-dotenv",
+    "streamlit>=1.45",
+    "structlog",
+    "uvicorn[standard]",
+]
+
+[dependency-groups]
+dev = ["fpdf2", "pytest"]
+
