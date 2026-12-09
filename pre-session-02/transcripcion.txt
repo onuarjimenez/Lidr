@@ -1,0 +1,9 @@
+Transcripción ficticia de una reunión con el equipo de marketing
+
+Cliente: Necesitamos una landing page para captar prospectos. El diseño ya está en Figma.
+Marketing: El formulario debe guardar nombre, correo y empresa en HubSpot. También queremos
+una sección de blog con un editor visual para que podamos publicar sin ayuda del equipo técnico.
+Cliente: El lanzamiento está previsto en cuatro semanas. Nosotros entregamos textos e imágenes.
+Desarrollo: Confirmaremos si ya hay acceso a HubSpot, qué campos se deben mapear y quién
+gestionará el alojamiento. También validaremos la página en móvil y probaremos el formulario.
+
