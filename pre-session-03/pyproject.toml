@@ -1,0 +1,17 @@
+[project]
+name = "estimador-cag-chat"
+version = "0.1.0"
+description = "API de estimación de software con OpenAI y contexto estático"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "openai",
+    "pydantic-settings",
+    "python-dotenv",
+    "streamlit>=1.45",
+    "uvicorn[standard]",
+]
+
+[dependency-groups]
+dev = ["httpx", "pytest"]
+
