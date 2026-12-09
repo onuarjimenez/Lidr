@@ -1,0 +1,20 @@
+## Ejemplo 1. Aplicación móvil para inspección de obras
+
+Los supervisores registran incidencias con fotos en campo. La aplicación debe funcionar sin conexión y sincronizar cuando haya cobertura.
+
+- Diseño de pantallas y flujo de inspección: 20 h.
+- Registro de incidencias, cámara y almacenamiento local: 48 h.
+- API y sincronización de datos y fotos: 48 h.
+- Pruebas de desconexión y despliegue: 24 h.
+- Total: 140 h. Supuesto: una sola plataforma móvil. Riesgo: conflictos de sincronización.
+
+## Ejemplo 2. Canal de datos para consolidar lecturas de energía
+
+Cada sede publica un CSV diario. El equipo necesita consolidar lecturas y detectar filas inválidas antes de publicarlas en el almacén analítico.
+
+- Diseño del esquema y validación de archivos: 18 h.
+- Ingestión programada y carga idempotente: 32 h.
+- Alertas y registro de errores: 14 h.
+- Pruebas con datos históricos y entrega: 16 h.
+- Total: 80 h. Supuesto: las sedes comparten el esquema CSV. Riesgo: archivos atrasados o duplicados.
+
