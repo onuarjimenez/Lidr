@@ -1,0 +1,36 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: estimator
+      POSTGRES_USER: estimator
+      POSTGRES_PASSWORD: estimator  # solo desarrollo local
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5433}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U estimator -d estimator"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  ai_service:
+    build: .
+    ports:
+      - "127.0.0.1:8766:8766"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: postgresql+asyncpg://estimator:estimator@postgres:5432/estimator
+      ESTIMATOR_API_URL: http://ai_service:8766
+    volumes:
+      - hf_cache:/opt/hf  # reranker weights survive restarts
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  hf_cache:
+  postgres_data:
