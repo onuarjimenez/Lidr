@@ -1,0 +1,17 @@
+[
+  {"id": "Q1", "query": "Online shop for a small gourmet food store with a product catalog, shopping cart, card payment and order confirmation email.",
+   "relevant_budget_ids": ["BUD-2024-005", "BUD-2024-017"],
+   "why": "Both are online stores. Grocery delivery (007) is about slots and routes, not about selling from a catalog."},
+  {"id": "Q2", "query": "Marketplace where independent sellers register, receive their share of each sale and handle customer refunds.",
+   "relevant_budget_ids": ["BUD-2024-006"],
+   "why": "Only 006 has vendors, payouts and disputes. Fashion returns (008) has a single seller."},
+  {"id": "Q3", "query": "Telehealth service where patients book appointments, join video consultations and have their vital signs monitored at home.",
+   "relevant_budget_ids": ["BUD-2024-009", "BUD-2024-010"],
+   "why": "009 covers appointments and video; 010 covers remote monitoring."},
+  {"id": "Q4", "query": "Platform for an industrial plant that collects sensor readings, predicts equipment failures and shows live dashboards to operators.",
+   "relevant_budget_ids": ["BUD-2024-013", "BUD-2024-015"],
+   "why": "013 is the direct match; 015 shares telemetry ingestion and forecasting."},
+  {"id": "Q5", "query": "Backend that processes card payments in real time, detects fraud and reconciles settlements for merchants.",
+   "relevant_budget_ids": ["BUD-2024-003"],
+   "why": "Only 003 is a payment gateway. Checkout components in online stores are a different, much smaller scope."}
+]
