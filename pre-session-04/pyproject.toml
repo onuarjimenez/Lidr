@@ -1,0 +1,20 @@
+[project]
+name = "estimador-formulario"
+version = "0.1.0"
+description = "Estimador con formulario tipado y prompts Jinja2 versionados"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "httpx",
+    "jinja2>=3.1",
+    "pydantic>=2",
+    "openai",
+    "pydantic-settings",
+    "python-dotenv",
+    "streamlit>=1.45",
+    "uvicorn[standard]",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
