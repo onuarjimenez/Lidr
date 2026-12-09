@@ -1,0 +1,57 @@
+11:00:09.680 POST /api/v1/estimate/multiagent
+11:00:09.872   supervisor decision
+11:00:09.884   agent: requirements_extractor
+11:00:10.015     POST api.openai.com/v1/responses
+2026-12-09 11:00:13 [info     ] agent_completed                agent=requirements_extractor request_id=9b1fad52396148548e53923f6bca36c0 summary='10 requirements, 8 components'
+11:00:13.609   supervisor decision
+11:00:13.613   agent: budget_searcher
+11:00:13.616     POST api.openai.com/v1/embeddings
+11:00:14.069     BEGIN;
+11:00:14.070     ;
+11:00:14.071     ROLLBACK;
+11:00:14.073     BEGIN;
+11:00:14.080     SELECT chunks.id,…S distance FROM chunks WHERE …
+2026-12-09 11:00:14 [info     ] agent_action                   agent=budget_searcher input='{"query": "Telemetry Collection and QKD Distribution: Collect antenna telemetry and distribute it over an encrypted link integrated with the Swiss vendor’s QKD hardware and C SDK.", "filters": null}' request_id=9b1fad52396148548e53923f6bca36c0 result='{"items": [{"chunk_id": "43", "budget_id": "BUD-2024-013", "component_id": "TELE-001", "sector": "industrial", "year": 2024, "estimated_hours": 170, "distance": 0.6415, "content": "[Project: Factory I' tool=search_budgets
+11:00:14.085     POST api.openai.com/v1/embeddings
+11:00:14.369     SELECT chunks.id,…S distance FROM chunks WHERE …
+2026-12-09 11:00:14 [info     ] agent_action                   agent=budget_searcher input='{"query": "Customs File Integration: Generate and transfer fixed-length antenna traffic files over FTP in Customs’ proprietary legacy format.", "filters": null}' request_id=9b1fad52396148548e53923f6bca36c0 result='{"items": [{"chunk_id": "48", "budget_id": "BUD-2024-014", "component_id": "YARD-003", "sector": "industrial", "year": 2023, "estimated_hours": 110, "distance": 0.6955, "content": "[Project: Warehouse' tool=search_budgets
+11:00:14.373     POST api.openai.com/v1/embeddings
+11:00:14.692     SELECT chunks.id,…S distance FROM chunks WHERE …
+2026-12-09 11:00:14 [info     ] agent_action                   agent=budget_searcher input='{"query": "Antenna Status Dashboard: Provide a dashboard showing antenna status, with support for peak ingestion and display workloads of 400,000 events per second.", "filters": null}' request_id=9b1fad52396148548e53923f6bca36c0 result='{"items": [{"chunk_id": "36", "budget_id": "BUD-2024-010", "component_id": "CARE-003", "sector": "healthcare", "year": 2024, "estimated_hours": 150, "distance": 0.6062, "content": "[Project: Remote pa' tool=search_budgets
+11:00:14.696     POST api.openai.com/v1/embeddings
+11:00:14.973     SELECT chunks.id,…S distance FROM chunks WHERE …
+2026-12-09 11:00:14 [info     ] agent_action                   agent=budget_searcher input='{"query": "Security and Compliance: Design and operate the platform to meet the consortium’s SOC 2 certification requirement.", "filters": null}' request_id=9b1fad52396148548e53923f6bca36c0 result='{"items": [{"chunk_id": "2", "budget_id": "BUD-2024-001", "component_id": "PSD2-002", "sector": "finance", "year": 2024, "estimated_hours": 160, "distance": 0.5548, "content": "[Project: Mobile bankin' tool=search_budgets
+11:00:14.977     POST api.openai.com/v1/embeddings
+11:00:15.381     SELECT chunks.id,…S distance FROM chunks WHERE …
+2026-12-09 11:00:15 [info     ] agent_action                   agent=budget_searcher input='{"query": "Localization: Make the user interface available in six languages.", "filters": null}' request_id=9b1fad52396148548e53923f6bca36c0 result='{"items": [{"chunk_id": "8", "budget_id": "BUD-2024-002", "component_id": "REPORT-004", "sector": "finance", "year": 2024, "estimated_hours": 60, "distance": 0.772, "content": "[Project: Automated loa' tool=search_budgets
+11:00:15.385     POST api.openai.com/v1/embeddings
+11:00:15.697     SELECT chunks.id,…S distance FROM chunks WHERE …
+2026-12-09 11:00:15 [info     ] agent_action                   agent=budget_searcher input='{"query": "Biometric Authentication and Key Custody: Implement iris-reader authentication with a custom device driver and protect keys using a FIPS 140-2 Level 3 certified HSM.", "filters": null}' request_id=9b1fad52396148548e53923f6bca36c0 result='{"items": [{"chunk_id": "1", "budget_id": "BUD-2024-001", "component_id": "AUTH-001", "sector": "finance", "year": 2024, "estimated_hours": 120, "distance": 0.6716, "content": "[Project: Mobile bankin' tool=search_budgets
+11:00:15.701     POST api.openai.com/v1/embeddings
+11:00:15.990     SELECT chunks.id,…S distance FROM chunks WHERE …
+2026-12-09 11:00:15 [info     ] agent_action                   agent=budget_searcher input='{"query": "User and Role Management: Provide functionality for managing user accounts and their roles.", "filters": null}' request_id=9b1fad52396148548e53923f6bca36c0 result='{"items": [{"chunk_id": "20", "budget_id": "BUD-2024-006", "component_id": "VENDOR-001", "sector": "ecommerce", "year": 2023, "estimated_hours": 130, "distance": 0.7109, "content": "[Project: Multi-ve' tool=search_budgets
+11:00:15.994     POST api.openai.com/v1/embeddings
+11:00:16.400     SELECT chunks.id,…S distance FROM chunks WHERE …
+2026-12-09 11:00:16 [info     ] agent_action                   agent=budget_searcher input='{"query": "Monthly Reporting: Generate a monthly report for the platform’s users.", "filters": null}' request_id=9b1fad52396148548e53923f6bca36c0 result='{"items": [{"chunk_id": "8", "budget_id": "BUD-2024-002", "component_id": "REPORT-004", "sector": "finance", "year": 2024, "estimated_hours": 60, "distance": 0.5515, "content": "[Project: Automated lo' tool=search_budgets
+2026-12-09 11:00:16 [info     ] agent_completed                agent=budget_searcher request_id=9b1fad52396148548e53923f6bca36c0 summary='24 matches'
+11:00:16.405   supervisor decision
+11:00:16.409   agent: estimate_generator
+11:00:16.412     POST api.openai.com/v1/responses
+2026-12-09 11:00:17 [info     ] agent_action                   agent=estimate_generator input='{"components": [{"name": "Telemetry Collection and QKD Distribution", "reference_amounts": []}, {"name": "Customs File Integration", "reference_amounts": []}, {"name": "Antenna Status Dashboard", "ref' request_id=9b1fad52396148548e53923f6bca36c0 result='{"components": [{"name": "Telemetry Collection and QKD Distribution", "reference_count": 0, "estimated_hours": 0.0, "unbudgeted": true}, {"name": "Customs File Integration", "reference_count": 0, "est' tool=calculate_estimate
+2026-12-09 11:00:17 [info     ] agent_completed                agent=estimate_generator request_id=9b1fad52396148548e53923f6bca36c0 summary='total=69.0h'
+11:00:17.537   supervisor decision
+11:00:17.540   agent: coherence_validator
+11:00:17.544     SELECT min(anon_1…) AS max_1 FROM (SELECT sum(…AS INTEGER)) AS total
+2026-12-09 11:00:17 [info     ] agent_action                   agent=coherence_validator input='{"estimate": {"components": [{"name": "Telemetry Collection and QKD Distribution", "reference_count": 0, "estimated_hours": 0.0, "unbudgeted": true, "category": "backend", "reference_budget_ids": [], ' request_id=9b1fad52396148548e53923f6bca36c0 result='{"issues": ["No historical reference for \'Telemetry Collection and QKD Distribution\'.", "No historical reference for \'Customs File Integration\'.", "No historical reference for \'Antenna Status Dashboar' tool=validate_estimate
+2026-12-09 11:00:17 [info     ] agent_completed                agent=coherence_validator request_id=9b1fad52396148548e53923f6bca36c0 summary='confidence=0.056'
+11:00:17.548   supervisor decision
+11:00:17.550   human_review_gate
+INFO:     172.25.0.1:45646 - "POST /api/v1/estimate/multiagent HTTP/1.1" 200 OK
+11:00:17.565 ROLLBACK;
+11:00:28.611 POST /api/v1/estimate/multiagent/nope/resume
+INFO:     172.25.0.1:40650 - "POST /api/v1/estimate/multiagent/nope/resume HTTP/1.1" 404 Not Found
+11:00:29.654 POST /api/v1/estimate/multiagent/edge-001/resume
+2026-12-09 11:00:29 [info     ] human_decision                 comment='Illustrative reviewer adjustment for the demo run' decision=adjust estimation_id=edge-001 request_id=159850f9485c4547aeda77134fac5310
+11:00:29.686   human_review_gate
+11:00:29.689   finalize
+INFO:     172.25.0.1:40652 - "POST /api/v1/estimate/multiagent/edge-001/resume HTTP/1.1" 200 OK

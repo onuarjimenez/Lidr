@@ -1,0 +1,30 @@
+10:55:15.384 POST /api/v1/estimate/graph
+10:55:15.621   node: extract_requirements
+10:55:15.779     POST api.openai.com/v1/responses
+10:55:18.003     requirements extracted
+10:55:18.005   node: classify_components
+10:55:18.008     POST api.openai.com/v1/responses
+10:55:19.897     components classified
+10:55:19.900   node: search_budgets
+10:55:19.901     search component
+10:55:19.903       POST api.openai.com/v1/embeddings
+10:55:20.368       BEGIN;
+10:55:20.369       ;
+10:55:20.370       ROLLBACK;
+10:55:20.372       BEGIN;
+10:55:20.382       SELECT chunks.id,…S distance FROM chunks WHERE …
+10:55:20.386     search component
+10:55:20.387       POST api.openai.com/v1/embeddings
+10:55:20.810       SELECT chunks.id,…S distance FROM chunks WHERE …
+10:55:20.812     search component
+10:55:20.813       POST api.openai.com/v1/embeddings
+10:55:21.105       SELECT chunks.id,…S distance FROM chunks WHERE …
+10:55:21.107     search component
+10:55:21.108       POST api.openai.com/v1/embeddings
+10:55:21.409       SELECT chunks.id,…S distance FROM chunks WHERE …
+10:55:21.413   node: generate_estimate
+10:55:21.415     POST api.openai.com/v1/responses
+10:55:22.359     estimate generated
+10:55:22.361   node: validate_and_consolidate
+10:55:22.361     validation finished
+10:55:22.363   node: flag_for_review

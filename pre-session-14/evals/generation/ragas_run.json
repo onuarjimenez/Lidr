@@ -1,0 +1,839 @@
+[
+  {
+    "id": "Q1",
+    "question": "Online shop for a small gourmet food store with a product catalog, shopping cart, card payment and order confirmation email.",
+    "answer": "Estimate covers the catalog, cart, card checkout, and order confirmation email. The bare-bones MVP chunks are the closest match to the requested scope.\nProduct catalog: 20 hours. The MVP source estimates 20 hours for a basic product list. This is the closest match to the requested product catalog.\nShopping cart: 24 hours. The MVP source estimates 24 hours for adding items to a cart, matching the requested shopping cart.\nCard payment checkout: 40 hours. The MVP source estimates 40 hours for checkout with card payment, directly matching the requested payment flow.\nOrder confirmation email: 12 hours. The MVP source estimates 12 hours to send a receipt, which is the closest match to an order confirmation email.\nTotal: 96 hours.",
+    "contexts": [
+      "[Project: Headless e-commerce storefront with personalized recommendations]\n[Client sector: ecommerce | Year: 2024 | Main tech: node]\nComponent: Cart and checkout service\nDescription: Stateless cart service with promotion engine, tax calculation and a checkout orchestration that integrates the payment provider.\nTech stack: node, redis, postgresql\nComplexity: high\nEstimated hours: 140",
+      "[Project: Bare-bones e-commerce MVP scoped in one-line tickets]\n[Client sector: ecommerce | Year: 2024 | Main tech: node]\nComponent: Order email\nDescription: Send receipt.\nTech stack: node\nComplexity: low\nEstimated hours: 12",
+      "[Project: Headless e-commerce storefront with personalized recommendations]\n[Client sector: ecommerce | Year: 2024 | Main tech: node]\nComponent: Product catalog API\nDescription: GraphQL catalog API with faceted search, inventory availability and multi-currency pricing backed by Elasticsearch.\nTech stack: node, graphql, elasticsearch\nComplexity: medium\nEstimated hours: 150",
+      "[Project: Bare-bones e-commerce MVP scoped in one-line tickets]\n[Client sector: ecommerce | Year: 2024 | Main tech: node]\nComponent: Checkout\nDescription: Pay with card.\nTech stack: node\nComplexity: medium\nEstimated hours: 40",
+      "[Project: Bare-bones e-commerce MVP scoped in one-line tickets]\n[Client sector: ecommerce | Year: 2024 | Main tech: node]\nComponent: Cart\nDescription: Add to cart.\nTech stack: node\nComplexity: low\nEstimated hours: 24",
+      "[Project: Grocery delivery app with slot booking and route optimization]\n[Client sector: ecommerce | Year: 2024 | Main tech: go]\nComponent: Real-time inventory sync\nDescription: Near-real-time inventory synchronization from store systems with out-of-stock substitution suggestions.\nTech stack: go, kafka\nComplexity: medium\nEstimated hours: 120",
+      "[Project: Headless e-commerce storefront with personalized recommendations]\n[Client sector: ecommerce | Year: 2024 | Main tech: node]\nComponent: Storefront PWA\nDescription: Progressive web app storefront consuming the headless APIs with server-side rendering for SEO.\nTech stack: next_js, react\nComplexity: low\nEstimated hours: 60",
+      "[Project: Bare-bones e-commerce MVP scoped in one-line tickets]\n[Client sector: ecommerce | Year: 2024 | Main tech: node]\nComponent: Product list\nDescription: List products.\nTech stack: node\nComplexity: low\nEstimated hours: 20"
+    ],
+    "ground_truth": "A minimal online shop for a small food store. Product list about 20 hours, cart about 24 hours, checkout with card payment about 40 hours, order confirmation email about 12 hours, admin page to edit products about 28 hours, and login about 16 hours: roughly 140 to 160 hours in total. A richer headless storefront with catalog API (150 hours), cart and checkout service (140 hours) and storefront PWA (60 hours) would be about 350 hours or more.",
+    "response": {
+      "request_id": "eb9ca2d8cf5d4546afa6ba925cd8352c",
+      "estimate": {
+        "summary": "Estimate covers the catalog, cart, card checkout, and order confirmation email. The bare-bones MVP chunks are the closest match to the requested scope.",
+        "lines": [
+          {
+            "component": "Product catalog",
+            "hours": 20.0,
+            "rationale": "The MVP source estimates 20 hours for a basic product list. This is the closest match to the requested product catalog.",
+            "grounded": true,
+            "sources": [
+              {
+                "chunk_id": "56",
+                "document_id": "17",
+                "evidence": "Estimated hours: 20"
+              }
+            ]
+          },
+          {
+            "component": "Shopping cart",
+            "hours": 24.0,
+            "rationale": "The MVP source estimates 24 hours for adding items to a cart, matching the requested shopping cart.",
+            "grounded": true,
+            "sources": [
+              {
+                "chunk_id": "57",
+                "document_id": "17",
+                "evidence": "Estimated hours: 24"
+              }
+            ]
+          },
+          {
+            "component": "Card payment checkout",
+            "hours": 40.0,
+            "rationale": "The MVP source estimates 40 hours for checkout with card payment, directly matching the requested payment flow.",
+            "grounded": true,
+            "sources": [
+              {
+                "chunk_id": "58",
+                "document_id": "17",
+                "evidence": "Estimated hours: 40"
+              }
+            ]
+          },
+          {
+            "component": "Order confirmation email",
+            "hours": 12.0,
+            "rationale": "The MVP source estimates 12 hours to send a receipt, which is the closest match to an order confirmation email.",
+            "grounded": true,
+            "sources": [
+              {
+                "chunk_id": "59",
+                "document_id": "17",
+                "evidence": "Estimated hours: 12"
+              }
+            ]
+          }
+        ]
+      },
+      "total_hours": 96.0,
+      "citation_report": {
+        "verdicts": [
+          {
+            "component": "Product catalog",
+            "status": "grounded",
+            "invalid_chunk_ids": []
+          },
+          {
+            "component": "Shopping cart",
+            "status": "grounded",
+            "invalid_chunk_ids": []
+          },
+          {
+            "component": "Card payment checkout",
+            "status": "grounded",
+            "invalid_chunk_ids": []
+          },
+          {
+            "component": "Order confirmation email",
+            "status": "grounded",
+            "invalid_chunk_ids": []
+          }
+        ],
+        "grounded": 4,
+        "dangling": 0,
+        "insufficient_data": 0
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "17",
+          "document_id": "5",
+          "budget_id": "BUD-2024-005",
+          "content": "[Project: Headless e-commerce storefront with personalized recommendations]\n[Client sector: ecommerce | Year: 2024 | Main tech: node]\nComponent: Cart and checkout service\nDescription: Stateless cart service with promotion engine, tax calculation and a checkout orchestration that integrates the payment provider.\nTech stack: node, redis, postgresql\nComplexity: high\nEstimated hours: 140"
+        },
+        {
+          "chunk_id": "59",
+          "document_id": "17",
+          "budget_id": "BUD-2024-017",
+          "content": "[Project: Bare-bones e-commerce MVP scoped in one-line tickets]\n[Client sector: ecommerce | Year: 2024 | Main tech: node]\nComponent: Order email\nDescription: Send receipt.\nTech stack: node\nComplexity: low\nEstimated hours: 12"
+        },
+        {
+          "chunk_id": "16",
+          "document_id": "5",
+          "budget_id": "BUD-2024-005",
+          "content": "[Project: Headless e-commerce storefront with personalized recommendations]\n[Client sector: ecommerce | Year: 2024 | Main tech: node]\nComponent: Product catalog API\nDescription: GraphQL catalog API with faceted search, inventory availability and multi-currency pricing backed by Elasticsearch.\nTech stack: node, graphql, elasticsearch\nComplexity: medium\nEstimated hours: 150"
+        },
+        {
+          "chunk_id": "58",
+          "document_id": "17",
+          "budget_id": "BUD-2024-017",
+          "content": "[Project: Bare-bones e-commerce MVP scoped in one-line tickets]\n[Client sector: ecommerce | Year: 2024 | Main tech: node]\nComponent: Checkout\nDescription: Pay with card.\nTech stack: node\nComplexity: medium\nEstimated hours: 40"
+        },
+        {
+          "chunk_id": "57",
+          "document_id": "17",
+          "budget_id": "BUD-2024-017",
+          "content": "[Project: Bare-bones e-commerce MVP scoped in one-line tickets]\n[Client sector: ecommerce | Year: 2024 | Main tech: node]\nComponent: Cart\nDescription: Add to cart.\nTech stack: node\nComplexity: low\nEstimated hours: 24"
+        },
+        {
+          "chunk_id": "26",
+          "document_id": "7",
+          "budget_id": "BUD-2024-007",
+          "content": "[Project: Grocery delivery app with slot booking and route optimization]\n[Client sector: ecommerce | Year: 2024 | Main tech: go]\nComponent: Real-time inventory sync\nDescription: Near-real-time inventory synchronization from store systems with out-of-stock substitution suggestions.\nTech stack: go, kafka\nComplexity: medium\nEstimated hours: 120"
+        },
+        {
+          "chunk_id": "19",
+          "document_id": "5",
+          "budget_id": "BUD-2024-005",
+          "content": "[Project: Headless e-commerce storefront with personalized recommendations]\n[Client sector: ecommerce | Year: 2024 | Main tech: node]\nComponent: Storefront PWA\nDescription: Progressive web app storefront consuming the headless APIs with server-side rendering for SEO.\nTech stack: next_js, react\nComplexity: low\nEstimated hours: 60"
+        },
+        {
+          "chunk_id": "56",
+          "document_id": "17",
+          "budget_id": "BUD-2024-017",
+          "content": "[Project: Bare-bones e-commerce MVP scoped in one-line tickets]\n[Client sector: ecommerce | Year: 2024 | Main tech: node]\nComponent: Product list\nDescription: List products.\nTech stack: node\nComplexity: low\nEstimated hours: 20"
+        }
+      ],
+      "model": "gpt-6-luna",
+      "tokens_in": 1216,
+      "tokens_out": 296,
+      "cost_usd": 0.000160505
+    },
+    "scores": {
+      "faithfulness": 0.26666666666666666,
+      "answer_relevancy": 0.5096491620287238,
+      "context_precision": 0.6683333333199667,
+      "context_recall": 0.5555555555555556,
+      "errors": []
+    }
+  },
+  {
+    "id": "Q2",
+    "question": "Marketplace where independent sellers register, receive their share of each sale and handle customer refunds.",
+    "answer": "The estimate covers seller onboarding, order split management, payout calculation, and customer dispute/refund handling, based on the closest historical marketplace components.\nSeller registration and onboarding: 130 hours. The closest match is vendor self-service onboarding, including identity verification and payout-account setup, estimated at 130 hours.\nOrder splitting across sellers: 170 hours. The historical marketplace component covers splitting orders across vendors and per-vendor fulfillment tracking, estimated at 170 hours.\nSeller share and payout calculation: 140 hours. The closest match is the marketplace payouts engine, which calculates commissions and reconciles payouts, estimated at 140 hours.\nCustomer refunds and disputes: 100 hours. The historical dispute and refund workflow includes partial refund support and is estimated at 100 hours.\nTotal: 540 hours.",
+    "contexts": [
+      "[Project: Multi-vendor marketplace with vendor payouts and dispute handling]\n[Client sector: ecommerce | Year: 2023 | Main tech: ruby_on_rails]\nComponent: Dispute and refund handling\nDescription: Buyer-seller dispute workflow with evidence upload, SLA timers and partial refund support.\nTech stack: ruby_on_rails\nComplexity: medium\nEstimated hours: 100",
+      "[Project: Multi-vendor marketplace with vendor payouts and dispute handling]\n[Client sector: ecommerce | Year: 2023 | Main tech: ruby_on_rails]\nComponent: Vendor payouts engine\nDescription: Scheduled marketplace payouts with commission calculation, holdback for disputes and reconciliation against the payment processor.\nTech stack: ruby_on_rails, postgresql\nComplexity: high\nEstimated hours: 140",
+      "[Project: Multi-vendor marketplace with vendor payouts and dispute handling]\n[Client sector: ecommerce | Year: 2023 | Main tech: ruby_on_rails]\nComponent: Split order management\nDescription: Order splitting across vendors, per-vendor fulfillment state machines and customer-facing consolidated order tracking.\nTech stack: ruby_on_rails, sidekiq, postgresql\nComplexity: high\nEstimated hours: 170",
+      "[Project: Multi-vendor marketplace with vendor payouts and dispute handling]\n[Client sector: ecommerce | Year: 2023 | Main tech: ruby_on_rails]\nComponent: Vendor onboarding and KYC\nDescription: Vendor self-service onboarding with identity verification, payout account setup and a manual review queue.\nTech stack: ruby_on_rails, postgresql\nComplexity: medium\nEstimated hours: 130",
+      "[Project: Fashion returns management and resale portal]\n[Client sector: ecommerce | Year: 2023 | Main tech: dotnet]\nComponent: Returns portal\nDescription: Self-service returns portal with label generation, reason capture and automatic restock or resale routing.\nTech stack: dotnet, sqlserver\nComplexity: medium\nEstimated hours: 140",
+      "[Project: Fashion returns management and resale portal]\n[Client sector: ecommerce | Year: 2023 | Main tech: dotnet]\nComponent: Resale listing sync\nDescription: Synchronization of graded resale items to the secondary storefront with availability and pricing updates.\nTech stack: dotnet, sqlserver\nComplexity: low\nEstimated hours: 60",
+      "[Project: Real-time payments gateway with fraud detection and reconciliation]\n[Client sector: finance | Year: 2023 | Main tech: java_spring]\nComponent: Merchant dashboard\nDescription: Merchant-facing dashboard for transaction search, refunds and payout tracking.\nTech stack: react, java_spring\nComplexity: low\nEstimated hours: 60",
+      "[Project: Headless e-commerce storefront with personalized recommendations]\n[Client sector: ecommerce | Year: 2024 | Main tech: node]\nComponent: Cart and checkout service\nDescription: Stateless cart service with promotion engine, tax calculation and a checkout orchestration that integrates the payment provider.\nTech stack: node, redis, postgresql\nComplexity: high\nEstimated hours: 140"
+    ],
+    "ground_truth": "A multi-vendor marketplace needs vendor onboarding and KYC (about 130 hours), split order management (about 170 hours), a vendor payouts engine (about 140 hours) and dispute and refund handling (about 100 hours): roughly 540 hours in total.",
+    "response": {
+      "request_id": "a022ec000aad49debc0834cdfe9fce65",
+      "estimate": {
+        "summary": "The estimate covers seller onboarding, order split management, payout calculation, and customer dispute/refund handling, based on the closest historical marketplace components.",
+        "lines": [
+          {
+            "component": "Seller registration and onboarding",
+            "hours": 130.0,
+            "rationale": "The closest match is vendor self-service onboarding, including identity verification and payout-account setup, estimated at 130 hours.",
+            "grounded": true,
+            "sources": [
+              {
+                "chunk_id": "20",
+                "document_id": "6",
+                "evidence": "Estimated hours: 130"
+              }
+            ]
+          },
+          {
+            "component": "Order splitting across sellers",
+            "hours": 170.0,
+            "rationale": "The historical marketplace component covers splitting orders across vendors and per-vendor fulfillment tracking, estimated at 170 hours.",
+            "grounded": true,
+            "sources": [
+              {
+                "chunk_id": "21",
+                "document_id": "6",
+                "evidence": "Estimated hours: 170"
+              }
+            ]
+          },
+          {
+            "component": "Seller share and payout calculation",
+            "hours": 140.0,
+            "rationale": "The closest match is the marketplace payouts engine, which calculates commissions and reconciles payouts, estimated at 140 hours.",
+            "grounded": true,
+            "sources": [
+              {
+                "chunk_id": "22",
+                "document_id": "6",
+                "evidence": "Estimated hours: 140"
+              }
+            ]
+          },
+          {
+            "component": "Customer refunds and disputes",
+            "hours": 100.0,
+            "rationale": "The historical dispute and refund workflow includes partial refund support and is estimated at 100 hours.",
+            "grounded": true,
+            "sources": [
+              {
+                "chunk_id": "23",
+                "document_id": "6",
+                "evidence": "Estimated hours: 100"
+              }
+            ]
+          }
+        ]
+      },
+      "total_hours": 540.0,
+      "citation_report": {
+        "verdicts": [
+          {
+            "component": "Seller registration and onboarding",
+            "status": "grounded",
+            "invalid_chunk_ids": []
+          },
+          {
+            "component": "Order splitting across sellers",
+            "status": "grounded",
+            "invalid_chunk_ids": []
+          },
+          {
+            "component": "Seller share and payout calculation",
+            "status": "grounded",
+            "invalid_chunk_ids": []
+          },
+          {
+            "component": "Customer refunds and disputes",
+            "status": "grounded",
+            "invalid_chunk_ids": []
+          }
+        ],
+        "grounded": 4,
+        "dangling": 0,
+        "insufficient_data": 0
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "23",
+          "document_id": "6",
+          "budget_id": "BUD-2024-006",
+          "content": "[Project: Multi-vendor marketplace with vendor payouts and dispute handling]\n[Client sector: ecommerce | Year: 2023 | Main tech: ruby_on_rails]\nComponent: Dispute and refund handling\nDescription: Buyer-seller dispute workflow with evidence upload, SLA timers and partial refund support.\nTech stack: ruby_on_rails\nComplexity: medium\nEstimated hours: 100"
+        },
+        {
+          "chunk_id": "22",
+          "document_id": "6",
+          "budget_id": "BUD-2024-006",
+          "content": "[Project: Multi-vendor marketplace with vendor payouts and dispute handling]\n[Client sector: ecommerce | Year: 2023 | Main tech: ruby_on_rails]\nComponent: Vendor payouts engine\nDescription: Scheduled marketplace payouts with commission calculation, holdback for disputes and reconciliation against the payment processor.\nTech stack: ruby_on_rails, postgresql\nComplexity: high\nEstimated hours: 140"
+        },
+        {
+          "chunk_id": "21",
+          "document_id": "6",
+          "budget_id": "BUD-2024-006",
+          "content": "[Project: Multi-vendor marketplace with vendor payouts and dispute handling]\n[Client sector: ecommerce | Year: 2023 | Main tech: ruby_on_rails]\nComponent: Split order management\nDescription: Order splitting across vendors, per-vendor fulfillment state machines and customer-facing consolidated order tracking.\nTech stack: ruby_on_rails, sidekiq, postgresql\nComplexity: high\nEstimated hours: 170"
+        },
+        {
+          "chunk_id": "20",
+          "document_id": "6",
+          "budget_id": "BUD-2024-006",
+          "content": "[Project: Multi-vendor marketplace with vendor payouts and dispute handling]\n[Client sector: ecommerce | Year: 2023 | Main tech: ruby_on_rails]\nComponent: Vendor onboarding and KYC\nDescription: Vendor self-service onboarding with identity verification, payout account setup and a manual review queue.\nTech stack: ruby_on_rails, postgresql\nComplexity: medium\nEstimated hours: 130"
+        },
+        {
+          "chunk_id": "27",
+          "document_id": "8",
+          "budget_id": "BUD-2024-008",
+          "content": "[Project: Fashion returns management and resale portal]\n[Client sector: ecommerce | Year: 2023 | Main tech: dotnet]\nComponent: Returns portal\nDescription: Self-service returns portal with label generation, reason capture and automatic restock or resale routing.\nTech stack: dotnet, sqlserver\nComplexity: medium\nEstimated hours: 140"
+        },
+        {
+          "chunk_id": "29",
+          "document_id": "8",
+          "budget_id": "BUD-2024-008",
+          "content": "[Project: Fashion returns management and resale portal]\n[Client sector: ecommerce | Year: 2023 | Main tech: dotnet]\nComponent: Resale listing sync\nDescription: Synchronization of graded resale items to the secondary storefront with availability and pricing updates.\nTech stack: dotnet, sqlserver\nComplexity: low\nEstimated hours: 60"
+        },
+        {
+          "chunk_id": "12",
+          "document_id": "3",
+          "budget_id": "BUD-2024-003",
+          "content": "[Project: Real-time payments gateway with fraud detection and reconciliation]\n[Client sector: finance | Year: 2023 | Main tech: java_spring]\nComponent: Merchant dashboard\nDescription: Merchant-facing dashboard for transaction search, refunds and payout tracking.\nTech stack: react, java_spring\nComplexity: low\nEstimated hours: 60"
+        },
+        {
+          "chunk_id": "17",
+          "document_id": "5",
+          "budget_id": "BUD-2024-005",
+          "content": "[Project: Headless e-commerce storefront with personalized recommendations]\n[Client sector: ecommerce | Year: 2024 | Main tech: node]\nComponent: Cart and checkout service\nDescription: Stateless cart service with promotion engine, tax calculation and a checkout orchestration that integrates the payment provider.\nTech stack: node, redis, postgresql\nComplexity: high\nEstimated hours: 140"
+        }
+      ],
+      "model": "gpt-6-luna",
+      "tokens_in": 1302,
+      "tokens_out": 300,
+      "cost_usd": 0.000163365
+    },
+    "scores": {
+      "faithfulness": 0.8235294117647058,
+      "answer_relevancy": 0.3998334909649938,
+      "context_precision": 0.5833333333041666,
+      "context_recall": 1.0,
+      "errors": []
+    }
+  },
+  {
+    "id": "Q3",
+    "question": "Telehealth service where patients book appointments, join video consultations and have their vital signs monitored at home.",
+    "answer": "The estimate covers appointment scheduling, video consultations, and home vital-sign ingestion and monitoring, using comparable healthcare project components. No direct evidence was provided for a patient-facing booking interface or a specific home-monitoring device integration beyond wearable data ingestion.\nAppointment scheduling: 150 hours. The historical scheduling component includes clinician availability, resource booking, reminders, and a cancellation waitlist. Its stated estimate is used directly.\nVideo consultations: 160 hours. The comparable telemedicine component supports WebRTC consultations, waiting rooms, in-call notes, and recording consent. Its stated estimate is used directly.\nHome vital-sign ingestion: 180 hours. The wearable ingestion pipeline handles heart-rate and SpO2 streams with deduplication and schema validation, matching the vital-sign data ingestion need. Its stated estimate is used directly.\nVital-sign alerting: 150 hours. The historical alerting engine uses configurable threshold- and trend-based rules to escalate abnormal vitals, which supports monitoring at home. Its stated estimate is used directly.\nCare team monitoring dashboard: 150 hours. The comparable dashboard lets clinicians triage alerts, view patient trends, and acknowledge interventions. Its stated estimate is used directly.\nPatient-facing booking interface: 0 hours. Insufficient data: the provided scheduling estimate covers the scheduling engine, but no chunk estimates a patient-facing booking interface.\nTotal: 790 hours.",
+    "contexts": [
+      "[Project: Patient appointment and telemedicine platform with HL7/FHIR integration]\n[Client sector: healthcare | Year: 2024 | Main tech: python_django]\nComponent: Telemedicine video sessions\nDescription: WebRTC-based video consultation with waiting room, in-call notes and secure recording consent handling.\nTech stack: python_django, webrtc\nComplexity: high\nEstimated hours: 160",
+      "[Project: Remote patient monitoring with wearable data ingestion and alerts]\n[Client sector: healthcare | Year: 2024 | Main tech: node]\nComponent: Care team dashboard\nDescription: Dashboard for clinicians to triage alerts, view patient trends and acknowledge interventions.\nTech stack: react, node\nComplexity: medium\nEstimated hours: 150",
+      "[Project: Remote patient monitoring with wearable data ingestion and alerts]\n[Client sector: healthcare | Year: 2024 | Main tech: node]\nComponent: Clinical alerting engine\nDescription: Threshold and trend-based alerting that escalates abnormal vitals to care teams with configurable rules per condition.\nTech stack: node, redis\nComplexity: high\nEstimated hours: 150",
+      "[Project: Patient appointment and telemedicine platform with HL7/FHIR integration]\n[Client sector: healthcare | Year: 2024 | Main tech: python_django]\nComponent: Appointment scheduling\nDescription: Scheduling engine with clinician availability, resource booking, reminders and a waitlist for cancellations.\nTech stack: python_django, celery\nComplexity: medium\nEstimated hours: 150",
+      "[Project: Remote patient monitoring with wearable data ingestion and alerts]\n[Client sector: healthcare | Year: 2024 | Main tech: node]\nComponent: Wearable data ingestion\nDescription: High-volume ingestion pipeline for heart-rate, SpO2 and activity streams from wearables, with deduplication and schema validation.\nTech stack: node, kafka, timescaledb\nComplexity: high\nEstimated hours: 180",
+      "[Project: Patient appointment and telemedicine platform with HL7/FHIR integration]\n[Client sector: healthcare | Year: 2024 | Main tech: python_django]\nComponent: Consent and audit module\nDescription: GDPR-aligned consent capture and immutable access audit trail for protected health information.\nTech stack: python_django, postgresql\nComplexity: low\nEstimated hours: 60",
+      "[Project: Patient appointment and telemedicine platform with HL7/FHIR integration]\n[Client sector: healthcare | Year: 2024 | Main tech: python_django]\nComponent: FHIR integration layer\nDescription: HL7 FHIR R4 integration that maps internal patient and encounter records to the hospital EHR, with terminology mapping and audit logging.\nTech stack: python_django, postgresql\nComplexity: high\nEstimated hours: 190",
+      "[Project: Clinical trial data capture and anonymization platform]\n[Client sector: healthcare | Year: 2024 | Main tech: python_fastapi]\nComponent: Electronic data capture forms\nDescription: Configurable eCRF builder with validation rules, query management and per-site access control for trial data entry.\nTech stack: python_fastapi, postgresql\nComplexity: high\nEstimated hours: 180"
+    ],
+    "ground_truth": "A telehealth service with home monitoring needs appointment scheduling (about 150 hours), telemedicine video sessions (about 160 hours), wearable data ingestion (about 180 hours) and a clinical alerting engine (about 150 hours): roughly 640 hours. A care team dashboard (about 150 hours) and consent and audit (about 60 hours) would be optional additions.",
+    "response": {
+      "request_id": "c8857f5a5fa246f7bbfa8da21681a231",
+      "estimate": {
+        "summary": "The estimate covers appointment scheduling, video consultations, and home vital-sign ingestion and monitoring, using comparable healthcare project components. No direct evidence was provided for a patient-facing booking interface or a specific home-monitoring device integration beyond wearable data ingestion.",
+        "lines": [
+          {
+            "component": "Appointment scheduling",
+            "hours": 150.0,
+            "rationale": "The historical scheduling component includes clinician availability, resource booking, reminders, and a cancellation waitlist. Its stated estimate is used directly.",
+            "grounded": true,
+            "sources": [
+              {
+                "chunk_id": "31",
+                "document_id": "9",
+                "evidence": "Estimated hours: 150"
+              }
+            ]
+          },
+          {
+            "component": "Video consultations",
+            "hours": 160.0,
+            "rationale": "The comparable telemedicine component supports WebRTC consultations, waiting rooms, in-call notes, and recording consent. Its stated estimate is used directly.",
+            "grounded": true,
+            "sources": [
+              {
+                "chunk_id": "32",
+                "document_id": "9",
+                "evidence": "Estimated hours: 160"
+              }
+            ]
+          },
+          {
+            "component": "Home vital-sign ingestion",
+            "hours": 180.0,
+            "rationale": "The wearable ingestion pipeline handles heart-rate and SpO2 streams with deduplication and schema validation, matching the vital-sign data ingestion need. Its stated estimate is used directly.",
+            "grounded": true,
+            "sources": [
+              {
+                "chunk_id": "34",
+                "document_id": "10",
+                "evidence": "Estimated hours: 180"
+              }
+            ]
+          },
+          {
+            "component": "Vital-sign alerting",
+            "hours": 150.0,
+            "rationale": "The historical alerting engine uses configurable threshold- and trend-based rules to escalate abnormal vitals, which supports monitoring at home. Its stated estimate is used directly.",
+            "grounded": true,
+            "sources": [
+              {
+                "chunk_id": "35",
+                "document_id": "10",
+                "evidence": "Estimated hours: 150"
+              }
+            ]
+          },
+          {
+            "component": "Care team monitoring dashboard",
+            "hours": 150.0,
+            "rationale": "The comparable dashboard lets clinicians triage alerts, view patient trends, and acknowledge interventions. Its stated estimate is used directly.",
+            "grounded": true,
+            "sources": [
+              {
+                "chunk_id": "36",
+                "document_id": "10",
+                "evidence": "Estimated hours: 150"
+              }
+            ]
+          },
+          {
+            "component": "Patient-facing booking interface",
+            "hours": 0.0,
+            "rationale": "Insufficient data: the provided scheduling estimate covers the scheduling engine, but no chunk estimates a patient-facing booking interface.",
+            "grounded": false,
+            "sources": []
+          }
+        ]
+      },
+      "total_hours": 790.0,
+      "citation_report": {
+        "verdicts": [
+          {
+            "component": "Appointment scheduling",
+            "status": "grounded",
+            "invalid_chunk_ids": []
+          },
+          {
+            "component": "Video consultations",
+            "status": "grounded",
+            "invalid_chunk_ids": []
+          },
+          {
+            "component": "Home vital-sign ingestion",
+            "status": "grounded",
+            "invalid_chunk_ids": []
+          },
+          {
+            "component": "Vital-sign alerting",
+            "status": "grounded",
+            "invalid_chunk_ids": []
+          },
+          {
+            "component": "Care team monitoring dashboard",
+            "status": "grounded",
+            "invalid_chunk_ids": []
+          },
+          {
+            "component": "Patient-facing booking interface",
+            "status": "insufficient_data",
+            "invalid_chunk_ids": []
+          }
+        ],
+        "grounded": 5,
+        "dangling": 0,
+        "insufficient_data": 1
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "32",
+          "document_id": "9",
+          "budget_id": "BUD-2024-009",
+          "content": "[Project: Patient appointment and telemedicine platform with HL7/FHIR integration]\n[Client sector: healthcare | Year: 2024 | Main tech: python_django]\nComponent: Telemedicine video sessions\nDescription: WebRTC-based video consultation with waiting room, in-call notes and secure recording consent handling.\nTech stack: python_django, webrtc\nComplexity: high\nEstimated hours: 160"
+        },
+        {
+          "chunk_id": "36",
+          "document_id": "10",
+          "budget_id": "BUD-2024-010",
+          "content": "[Project: Remote patient monitoring with wearable data ingestion and alerts]\n[Client sector: healthcare | Year: 2024 | Main tech: node]\nComponent: Care team dashboard\nDescription: Dashboard for clinicians to triage alerts, view patient trends and acknowledge interventions.\nTech stack: react, node\nComplexity: medium\nEstimated hours: 150"
+        },
+        {
+          "chunk_id": "35",
+          "document_id": "10",
+          "budget_id": "BUD-2024-010",
+          "content": "[Project: Remote patient monitoring with wearable data ingestion and alerts]\n[Client sector: healthcare | Year: 2024 | Main tech: node]\nComponent: Clinical alerting engine\nDescription: Threshold and trend-based alerting that escalates abnormal vitals to care teams with configurable rules per condition.\nTech stack: node, redis\nComplexity: high\nEstimated hours: 150"
+        },
+        {
+          "chunk_id": "31",
+          "document_id": "9",
+          "budget_id": "BUD-2024-009",
+          "content": "[Project: Patient appointment and telemedicine platform with HL7/FHIR integration]\n[Client sector: healthcare | Year: 2024 | Main tech: python_django]\nComponent: Appointment scheduling\nDescription: Scheduling engine with clinician availability, resource booking, reminders and a waitlist for cancellations.\nTech stack: python_django, celery\nComplexity: medium\nEstimated hours: 150"
+        },
+        {
+          "chunk_id": "34",
+          "document_id": "10",
+          "budget_id": "BUD-2024-010",
+          "content": "[Project: Remote patient monitoring with wearable data ingestion and alerts]\n[Client sector: healthcare | Year: 2024 | Main tech: node]\nComponent: Wearable data ingestion\nDescription: High-volume ingestion pipeline for heart-rate, SpO2 and activity streams from wearables, with deduplication and schema validation.\nTech stack: node, kafka, timescaledb\nComplexity: high\nEstimated hours: 180"
+        },
+        {
+          "chunk_id": "33",
+          "document_id": "9",
+          "budget_id": "BUD-2024-009",
+          "content": "[Project: Patient appointment and telemedicine platform with HL7/FHIR integration]\n[Client sector: healthcare | Year: 2024 | Main tech: python_django]\nComponent: Consent and audit module\nDescription: GDPR-aligned consent capture and immutable access audit trail for protected health information.\nTech stack: python_django, postgresql\nComplexity: low\nEstimated hours: 60"
+        },
+        {
+          "chunk_id": "30",
+          "document_id": "9",
+          "budget_id": "BUD-2024-009",
+          "content": "[Project: Patient appointment and telemedicine platform with HL7/FHIR integration]\n[Client sector: healthcare | Year: 2024 | Main tech: python_django]\nComponent: FHIR integration layer\nDescription: HL7 FHIR R4 integration that maps internal patient and encounter records to the hospital EHR, with terminology mapping and audit logging.\nTech stack: python_django, postgresql\nComplexity: high\nEstimated hours: 190"
+        },
+        {
+          "chunk_id": "40",
+          "document_id": "12",
+          "budget_id": "BUD-2024-012",
+          "content": "[Project: Clinical trial data capture and anonymization platform]\n[Client sector: healthcare | Year: 2024 | Main tech: python_fastapi]\nComponent: Electronic data capture forms\nDescription: Configurable eCRF builder with validation rules, query management and per-site access control for trial data entry.\nTech stack: python_fastapi, postgresql\nComplexity: high\nEstimated hours: 180"
+        }
+      ],
+      "model": "gpt-6-luna",
+      "tokens_in": 1332,
+      "tokens_out": 462,
+      "cost_usd": 0.000244665
+    },
+    "scores": {
+      "faithfulness": 0.8048780487804879,
+      "answer_relevancy": 0.43192320703462456,
+      "context_precision": 0.8041666666465626,
+      "context_recall": 1.0,
+      "errors": []
+    }
+  },
+  {
+    "id": "Q4",
+    "question": "Platform for an industrial plant that collects sensor readings, predicts equipment failures and shows live dashboards to operators.",
+    "answer": "The estimate covers sensor telemetry ingestion, predictive maintenance models, and operator dashboard integration. The dashboard estimate is based on a read-only SCADA integration precedent; a separate live-dashboard build is not independently supported by the retrieved chunks.\nSensor telemetry ingestion: 170 hours. The source describes MQTT sensor telemetry ingestion with edge buffering and out-of-order handling, matching the requested collection of industrial sensor readings.\nPredictive maintenance models: 200 hours. The source estimates anomaly detection and remaining-useful-life models that flag machines at risk of failure, directly matching the failure-prediction requirement.\nOperator live dashboards: 130 hours. The closest industrial precedent is read-only SCADA integration that overlays predictive alerts on existing operator dashboards, so this estimate covers that integration scope rather than a standalone dashboard rebuild.\nTotal: 500 hours.",
+    "contexts": [
+      "[Project: Factory IoT telemetry and predictive maintenance system]\n[Client sector: industrial | Year: 2024 | Main tech: python_fastapi]\nComponent: SCADA dashboard integration\nDescription: Read-only integration with the plant SCADA system to overlay predictive alerts on existing operator dashboards.\nTech stack: python_fastapi\nComplexity: medium\nEstimated hours: 130",
+      "[Project: Factory IoT telemetry and predictive maintenance system]\n[Client sector: industrial | Year: 2024 | Main tech: python_fastapi]\nComponent: Sensor telemetry ingestion\nDescription: MQTT-based ingestion of machine sensor telemetry into a time-series store, with edge buffering and out-of-order handling.\nTech stack: python_fastapi, mqtt, timescaledb\nComplexity: high\nEstimated hours: 170",
+      "[Project: Factory IoT telemetry and predictive maintenance system]\n[Client sector: industrial | Year: 2024 | Main tech: python_fastapi]\nComponent: Predictive maintenance models\nDescription: Anomaly detection and remaining-useful-life models that flag machines at risk of failure and schedule maintenance windows.\nTech stack: python_fastapi, scikit_learn\nComplexity: high\nEstimated hours: 200",
+      "[Project: Energy grid monitoring and demand-response platform]\n[Client sector: industrial | Year: 2024 | Main tech: java_spring]\nComponent: Smart meter data pipeline\nDescription: Ingestion and validation of smart-meter interval data at scale, with gap filling and unit normalization.\nTech stack: java_spring, kafka, cassandra\nComplexity: high\nEstimated hours: 200",
+      "[Project: Energy grid monitoring and demand-response platform]\n[Client sector: industrial | Year: 2024 | Main tech: java_spring]\nComponent: Load forecasting service\nDescription: Short-term load forecasting per substation feeding the demand-response scheduler.\nTech stack: java_spring\nComplexity: medium\nEstimated hours: 140",
+      "[Project: Energy grid monitoring and demand-response platform]\n[Client sector: industrial | Year: 2024 | Main tech: java_spring]\nComponent: Demand-response engine\nDescription: Demand-response event engine that dispatches load-shedding signals to participating sites and verifies delivered curtailment.\nTech stack: java_spring, postgresql\nComplexity: high\nEstimated hours: 200",
+      "[Project: Remote patient monitoring with wearable data ingestion and alerts]\n[Client sector: healthcare | Year: 2024 | Main tech: node]\nComponent: Care team dashboard\nDescription: Dashboard for clinicians to triage alerts, view patient trends and acknowledge interventions.\nTech stack: react, node\nComplexity: medium\nEstimated hours: 150",
+      "[Project: Warehouse management system with automated guided vehicle coordination]\n[Client sector: industrial | Year: 2023 | Main tech: go]\nComponent: Operations KPI reporting\nDescription: Throughput, accuracy and utilization reporting with shift-level rollups.\nTech stack: go\nComplexity: low\nEstimated hours: 50"
+    ],
+    "ground_truth": "An industrial predictive maintenance platform needs sensor telemetry ingestion (about 170 hours), predictive maintenance models (about 200 hours) and dashboard integration for operators (about 130 hours): roughly 500 hours in total.",
+    "response": {
+      "request_id": "aa2a169783ac479f8dbfcb431fd8dc49",
+      "estimate": {
+        "summary": "The estimate covers sensor telemetry ingestion, predictive maintenance models, and operator dashboard integration. The dashboard estimate is based on a read-only SCADA integration precedent; a separate live-dashboard build is not independently supported by the retrieved chunks.",
+        "lines": [
+          {
+            "component": "Sensor telemetry ingestion",
+            "hours": 170.0,
+            "rationale": "The source describes MQTT sensor telemetry ingestion with edge buffering and out-of-order handling, matching the requested collection of industrial sensor readings.",
+            "grounded": true,
+            "sources": [
+              {
+                "chunk_id": "43",
+                "document_id": "13",
+                "evidence": "Estimated hours: 170"
+              }
+            ]
+          },
+          {
+            "component": "Predictive maintenance models",
+            "hours": 200.0,
+            "rationale": "The source estimates anomaly detection and remaining-useful-life models that flag machines at risk of failure, directly matching the failure-prediction requirement.",
+            "grounded": true,
+            "sources": [
+              {
+                "chunk_id": "44",
+                "document_id": "13",
+                "evidence": "Estimated hours: 200"
+              }
+            ]
+          },
+          {
+            "component": "Operator live dashboards",
+            "hours": 130.0,
+            "rationale": "The closest industrial precedent is read-only SCADA integration that overlays predictive alerts on existing operator dashboards, so this estimate covers that integration scope rather than a standalone dashboard rebuild.",
+            "grounded": true,
+            "sources": [
+              {
+                "chunk_id": "45",
+                "document_id": "13",
+                "evidence": "Estimated hours: 130"
+              }
+            ]
+          }
+        ]
+      },
+      "total_hours": 500.0,
+      "citation_report": {
+        "verdicts": [
+          {
+            "component": "Sensor telemetry ingestion",
+            "status": "grounded",
+            "invalid_chunk_ids": []
+          },
+          {
+            "component": "Predictive maintenance models",
+            "status": "grounded",
+            "invalid_chunk_ids": []
+          },
+          {
+            "component": "Operator live dashboards",
+            "status": "grounded",
+            "invalid_chunk_ids": []
+          }
+        ],
+        "grounded": 3,
+        "dangling": 0,
+        "insufficient_data": 0
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "45",
+          "document_id": "13",
+          "budget_id": "BUD-2024-013",
+          "content": "[Project: Factory IoT telemetry and predictive maintenance system]\n[Client sector: industrial | Year: 2024 | Main tech: python_fastapi]\nComponent: SCADA dashboard integration\nDescription: Read-only integration with the plant SCADA system to overlay predictive alerts on existing operator dashboards.\nTech stack: python_fastapi\nComplexity: medium\nEstimated hours: 130"
+        },
+        {
+          "chunk_id": "43",
+          "document_id": "13",
+          "budget_id": "BUD-2024-013",
+          "content": "[Project: Factory IoT telemetry and predictive maintenance system]\n[Client sector: industrial | Year: 2024 | Main tech: python_fastapi]\nComponent: Sensor telemetry ingestion\nDescription: MQTT-based ingestion of machine sensor telemetry into a time-series store, with edge buffering and out-of-order handling.\nTech stack: python_fastapi, mqtt, timescaledb\nComplexity: high\nEstimated hours: 170"
+        },
+        {
+          "chunk_id": "44",
+          "document_id": "13",
+          "budget_id": "BUD-2024-013",
+          "content": "[Project: Factory IoT telemetry and predictive maintenance system]\n[Client sector: industrial | Year: 2024 | Main tech: python_fastapi]\nComponent: Predictive maintenance models\nDescription: Anomaly detection and remaining-useful-life models that flag machines at risk of failure and schedule maintenance windows.\nTech stack: python_fastapi, scikit_learn\nComplexity: high\nEstimated hours: 200"
+        },
+        {
+          "chunk_id": "50",
+          "document_id": "15",
+          "budget_id": "BUD-2024-015",
+          "content": "[Project: Energy grid monitoring and demand-response platform]\n[Client sector: industrial | Year: 2024 | Main tech: java_spring]\nComponent: Smart meter data pipeline\nDescription: Ingestion and validation of smart-meter interval data at scale, with gap filling and unit normalization.\nTech stack: java_spring, kafka, cassandra\nComplexity: high\nEstimated hours: 200"
+        },
+        {
+          "chunk_id": "52",
+          "document_id": "15",
+          "budget_id": "BUD-2024-015",
+          "content": "[Project: Energy grid monitoring and demand-response platform]\n[Client sector: industrial | Year: 2024 | Main tech: java_spring]\nComponent: Load forecasting service\nDescription: Short-term load forecasting per substation feeding the demand-response scheduler.\nTech stack: java_spring\nComplexity: medium\nEstimated hours: 140"
+        },
+        {
+          "chunk_id": "51",
+          "document_id": "15",
+          "budget_id": "BUD-2024-015",
+          "content": "[Project: Energy grid monitoring and demand-response platform]\n[Client sector: industrial | Year: 2024 | Main tech: java_spring]\nComponent: Demand-response engine\nDescription: Demand-response event engine that dispatches load-shedding signals to participating sites and verifies delivered curtailment.\nTech stack: java_spring, postgresql\nComplexity: high\nEstimated hours: 200"
+        },
+        {
+          "chunk_id": "36",
+          "document_id": "10",
+          "budget_id": "BUD-2024-010",
+          "content": "[Project: Remote patient monitoring with wearable data ingestion and alerts]\n[Client sector: healthcare | Year: 2024 | Main tech: node]\nComponent: Care team dashboard\nDescription: Dashboard for clinicians to triage alerts, view patient trends and acknowledge interventions.\nTech stack: react, node\nComplexity: medium\nEstimated hours: 150"
+        },
+        {
+          "chunk_id": "49",
+          "document_id": "14",
+          "budget_id": "BUD-2024-014",
+          "content": "[Project: Warehouse management system with automated guided vehicle coordination]\n[Client sector: industrial | Year: 2023 | Main tech: go]\nComponent: Operations KPI reporting\nDescription: Throughput, accuracy and utilization reporting with shift-level rollups.\nTech stack: go\nComplexity: low\nEstimated hours: 50"
+        }
+      ],
+      "model": "gpt-6-luna",
+      "tokens_in": 1292,
+      "tokens_out": 270,
+      "cost_usd": 0.000148265
+    },
+    "scores": {
+      "faithfulness": 0.9411764705882353,
+      "answer_relevancy": 0.5404037208751343,
+      "context_precision": 0.99999999995,
+      "context_recall": 1.0,
+      "errors": []
+    }
+  },
+  {
+    "id": "Q5",
+    "question": "Backend that processes card payments in real time, detects fraud and reconciles settlements for merchants.",
+    "answer": "The estimate covers the real-time payment gateway, fraud detection, and settlement reconciliation. A merchant dashboard is included as a related feature supported by the historical project context.\nPayment gateway core: 220 hours. The historical gateway core covers high-throughput authorization and capture, idempotency, retries, and acquirer adapters, matching the requested real-time card payment processing.\nReal-time fraud detection: 200 hours. The source covers streaming fraud scoring on the authorization path with velocity rules and a model, directly supporting the requested fraud detection.\nSettlement reconciliation: 120 hours. The source describes settlement file ingestion and reconciliation across gateway, acquirer, and ledger, matching the requested merchant settlement reconciliation.\nMerchant dashboard: 60 hours. The historical project includes a merchant-facing dashboard with transaction search and payout tracking, a related feature for merchants using the requested backend.\nTotal: 600 hours.",
+    "contexts": [
+      "[Project: Real-time payments gateway with fraud detection and reconciliation]\n[Client sector: finance | Year: 2023 | Main tech: java_spring]\nComponent: Merchant dashboard\nDescription: Merchant-facing dashboard for transaction search, refunds and payout tracking.\nTech stack: react, java_spring\nComplexity: low\nEstimated hours: 60",
+      "[Project: Real-time payments gateway with fraud detection and reconciliation]\n[Client sector: finance | Year: 2023 | Main tech: java_spring]\nComponent: Payment gateway core\nDescription: High-throughput payment authorization and capture service with idempotency keys, retry semantics and pluggable acquirer adapters.\nTech stack: java_spring, kafka, postgresql\nComplexity: high\nEstimated hours: 220",
+      "[Project: Real-time payments gateway with fraud detection and reconciliation]\n[Client sector: finance | Year: 2023 | Main tech: java_spring]\nComponent: Settlement reconciliation\nDescription: Daily settlement file ingestion and three-way reconciliation between gateway, acquirer and ledger with exception queues.\nTech stack: java_spring, postgresql\nComplexity: medium\nEstimated hours: 120",
+      "[Project: Real-time payments gateway with fraud detection and reconciliation]\n[Client sector: finance | Year: 2023 | Main tech: java_spring]\nComponent: Real-time fraud detection\nDescription: Streaming fraud scoring on the authorization path using velocity rules and a gradient-boosted model served with sub-50ms latency.\nTech stack: java_spring, kafka, redis\nComplexity: high\nEstimated hours: 200",
+      "[Project: Multi-vendor marketplace with vendor payouts and dispute handling]\n[Client sector: ecommerce | Year: 2023 | Main tech: ruby_on_rails]\nComponent: Vendor payouts engine\nDescription: Scheduled marketplace payouts with commission calculation, holdback for disputes and reconciliation against the payment processor.\nTech stack: ruby_on_rails, postgresql\nComplexity: high\nEstimated hours: 140",
+      "[Project: Mobile banking API with OAuth 2.0 authentication and PSD2 compliance]\n[Client sector: finance | Year: 2024 | Main tech: ruby_on_rails]\nComponent: Transaction ledger service\nDescription: Double-entry transaction ledger with idempotent writes, daily reconciliation jobs and an audit trail of every balance change.\nTech stack: ruby_on_rails, postgresql, sidekiq\nComplexity: medium\nEstimated hours: 140",
+      "[Project: Multi-vendor marketplace with vendor payouts and dispute handling]\n[Client sector: ecommerce | Year: 2023 | Main tech: ruby_on_rails]\nComponent: Vendor onboarding and KYC\nDescription: Vendor self-service onboarding with identity verification, payout account setup and a manual review queue.\nTech stack: ruby_on_rails, postgresql\nComplexity: medium\nEstimated hours: 130",
+      "[Project: Multi-vendor marketplace with vendor payouts and dispute handling]\n[Client sector: ecommerce | Year: 2023 | Main tech: ruby_on_rails]\nComponent: Dispute and refund handling\nDescription: Buyer-seller dispute workflow with evidence upload, SLA timers and partial refund support.\nTech stack: ruby_on_rails\nComplexity: medium\nEstimated hours: 100"
+    ],
+    "ground_truth": "A real-time card payments backend needs a payment gateway core (about 220 hours), real-time fraud detection (about 200 hours), settlement reconciliation (about 120 hours) and a merchant dashboard (about 60 hours): roughly 600 hours in total.",
+    "response": {
+      "request_id": "288f5de9340340c3888cb980e970a1c6",
+      "estimate": {
+        "summary": "The estimate covers the real-time payment gateway, fraud detection, and settlement reconciliation. A merchant dashboard is included as a related feature supported by the historical project context.",
+        "lines": [
+          {
+            "component": "Payment gateway core",
+            "hours": 220.0,
+            "rationale": "The historical gateway core covers high-throughput authorization and capture, idempotency, retries, and acquirer adapters, matching the requested real-time card payment processing.",
+            "grounded": true,
+            "sources": [
+              {
+                "chunk_id": "9",
+                "document_id": "3",
+                "evidence": "Estimated hours: 220"
+              }
+            ]
+          },
+          {
+            "component": "Real-time fraud detection",
+            "hours": 200.0,
+            "rationale": "The source covers streaming fraud scoring on the authorization path with velocity rules and a model, directly supporting the requested fraud detection.",
+            "grounded": true,
+            "sources": [
+              {
+                "chunk_id": "10",
+                "document_id": "3",
+                "evidence": "Estimated hours: 200"
+              }
+            ]
+          },
+          {
+            "component": "Settlement reconciliation",
+            "hours": 120.0,
+            "rationale": "The source describes settlement file ingestion and reconciliation across gateway, acquirer, and ledger, matching the requested merchant settlement reconciliation.",
+            "grounded": true,
+            "sources": [
+              {
+                "chunk_id": "11",
+                "document_id": "3",
+                "evidence": "Estimated hours: 120"
+              }
+            ]
+          },
+          {
+            "component": "Merchant dashboard",
+            "hours": 60.0,
+            "rationale": "The historical project includes a merchant-facing dashboard with transaction search and payout tracking, a related feature for merchants using the requested backend.",
+            "grounded": true,
+            "sources": [
+              {
+                "chunk_id": "12",
+                "document_id": "3",
+                "evidence": "Estimated hours: 60"
+              }
+            ]
+          }
+        ]
+      },
+      "total_hours": 600.0,
+      "citation_report": {
+        "verdicts": [
+          {
+            "component": "Payment gateway core",
+            "status": "grounded",
+            "invalid_chunk_ids": []
+          },
+          {
+            "component": "Real-time fraud detection",
+            "status": "grounded",
+            "invalid_chunk_ids": []
+          },
+          {
+            "component": "Settlement reconciliation",
+            "status": "grounded",
+            "invalid_chunk_ids": []
+          },
+          {
+            "component": "Merchant dashboard",
+            "status": "grounded",
+            "invalid_chunk_ids": []
+          }
+        ],
+        "grounded": 4,
+        "dangling": 0,
+        "insufficient_data": 0
+      },
+      "retrieved_chunks": [
+        {
+          "chunk_id": "12",
+          "document_id": "3",
+          "budget_id": "BUD-2024-003",
+          "content": "[Project: Real-time payments gateway with fraud detection and reconciliation]\n[Client sector: finance | Year: 2023 | Main tech: java_spring]\nComponent: Merchant dashboard\nDescription: Merchant-facing dashboard for transaction search, refunds and payout tracking.\nTech stack: react, java_spring\nComplexity: low\nEstimated hours: 60"
+        },
+        {
+          "chunk_id": "9",
+          "document_id": "3",
+          "budget_id": "BUD-2024-003",
+          "content": "[Project: Real-time payments gateway with fraud detection and reconciliation]\n[Client sector: finance | Year: 2023 | Main tech: java_spring]\nComponent: Payment gateway core\nDescription: High-throughput payment authorization and capture service with idempotency keys, retry semantics and pluggable acquirer adapters.\nTech stack: java_spring, kafka, postgresql\nComplexity: high\nEstimated hours: 220"
+        },
+        {
+          "chunk_id": "11",
+          "document_id": "3",
+          "budget_id": "BUD-2024-003",
+          "content": "[Project: Real-time payments gateway with fraud detection and reconciliation]\n[Client sector: finance | Year: 2023 | Main tech: java_spring]\nComponent: Settlement reconciliation\nDescription: Daily settlement file ingestion and three-way reconciliation between gateway, acquirer and ledger with exception queues.\nTech stack: java_spring, postgresql\nComplexity: medium\nEstimated hours: 120"
+        },
+        {
+          "chunk_id": "10",
+          "document_id": "3",
+          "budget_id": "BUD-2024-003",
+          "content": "[Project: Real-time payments gateway with fraud detection and reconciliation]\n[Client sector: finance | Year: 2023 | Main tech: java_spring]\nComponent: Real-time fraud detection\nDescription: Streaming fraud scoring on the authorization path using velocity rules and a gradient-boosted model served with sub-50ms latency.\nTech stack: java_spring, kafka, redis\nComplexity: high\nEstimated hours: 200"
+        },
+        {
+          "chunk_id": "22",
+          "document_id": "6",
+          "budget_id": "BUD-2024-006",
+          "content": "[Project: Multi-vendor marketplace with vendor payouts and dispute handling]\n[Client sector: ecommerce | Year: 2023 | Main tech: ruby_on_rails]\nComponent: Vendor payouts engine\nDescription: Scheduled marketplace payouts with commission calculation, holdback for disputes and reconciliation against the payment processor.\nTech stack: ruby_on_rails, postgresql\nComplexity: high\nEstimated hours: 140"
+        },
+        {
+          "chunk_id": "3",
+          "document_id": "1",
+          "budget_id": "BUD-2024-001",
+          "content": "[Project: Mobile banking API with OAuth 2.0 authentication and PSD2 compliance]\n[Client sector: finance | Year: 2024 | Main tech: ruby_on_rails]\nComponent: Transaction ledger service\nDescription: Double-entry transaction ledger with idempotent writes, daily reconciliation jobs and an audit trail of every balance change.\nTech stack: ruby_on_rails, postgresql, sidekiq\nComplexity: medium\nEstimated hours: 140"
+        },
+        {
+          "chunk_id": "20",
+          "document_id": "6",
+          "budget_id": "BUD-2024-006",
+          "content": "[Project: Multi-vendor marketplace with vendor payouts and dispute handling]\n[Client sector: ecommerce | Year: 2023 | Main tech: ruby_on_rails]\nComponent: Vendor onboarding and KYC\nDescription: Vendor self-service onboarding with identity verification, payout account setup and a manual review queue.\nTech stack: ruby_on_rails, postgresql\nComplexity: medium\nEstimated hours: 130"
+        },
+        {
+          "chunk_id": "23",
+          "document_id": "6",
+          "budget_id": "BUD-2024-006",
+          "content": "[Project: Multi-vendor marketplace with vendor payouts and dispute handling]\n[Client sector: ecommerce | Year: 2023 | Main tech: ruby_on_rails]\nComponent: Dispute and refund handling\nDescription: Buyer-seller dispute workflow with evidence upload, SLA timers and partial refund support.\nTech stack: ruby_on_rails\nComplexity: medium\nEstimated hours: 100"
+        }
+      ],
+      "model": "gpt-6-luna",
+      "tokens_in": 1340,
+      "tokens_out": 317,
+      "cost_usd": 0.00017224500000000002
+    },
+    "scores": {
+      "faithfulness": 0.75,
+      "answer_relevancy": 0.44726362743894477,
+      "context_precision": 0.499999999975,
+      "context_recall": 1.0,
+      "errors": []
+    }
+  }
+]

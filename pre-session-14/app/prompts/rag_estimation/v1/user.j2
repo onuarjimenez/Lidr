@@ -1,0 +1,9 @@
+Project description:
+{{ description }}
+
+Retrieved context:
+{% for chunk in chunks %}
+<chunk chunk_id="{{ chunk.chunk_id }}" document_id="{{ chunk.document_id }}" budget_id="{{ chunk.budget_id }}">
+{{ chunk.content }}
+</chunk>
+{% endfor %}
