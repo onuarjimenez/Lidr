@@ -1,0 +1,50 @@
+[
+  {
+    "id": "Q1",
+    "query": "Online shop for a small gourmet food store with a product catalog, shopping cart, card payment and order confirmation email.",
+    "relevant_budget_ids": [
+      "BUD-2024-005",
+      "BUD-2024-017"
+    ],
+    "why": "Both are online stores. Grocery delivery (007) is about slots and routes, not about selling from a catalog.",
+    "ground_truth": "A minimal online shop for a small food store. Product list about 20 hours, cart about 24 hours, checkout with card payment about 40 hours, order confirmation email about 12 hours, admin page to edit products about 28 hours, and login about 16 hours: roughly 140 to 160 hours in total. A richer headless storefront with catalog API (150 hours), cart and checkout service (140 hours) and storefront PWA (60 hours) would be about 350 hours or more."
+  },
+  {
+    "id": "Q2",
+    "query": "Marketplace where independent sellers register, receive their share of each sale and handle customer refunds.",
+    "relevant_budget_ids": [
+      "BUD-2024-006"
+    ],
+    "why": "Only 006 has vendors, payouts and disputes. Fashion returns (008) has a single seller.",
+    "ground_truth": "A multi-vendor marketplace needs vendor onboarding and KYC (about 130 hours), split order management (about 170 hours), a vendor payouts engine (about 140 hours) and dispute and refund handling (about 100 hours): roughly 540 hours in total."
+  },
+  {
+    "id": "Q3",
+    "query": "Telehealth service where patients book appointments, join video consultations and have their vital signs monitored at home.",
+    "relevant_budget_ids": [
+      "BUD-2024-009",
+      "BUD-2024-010"
+    ],
+    "why": "009 covers appointments and video; 010 covers remote monitoring.",
+    "ground_truth": "A telehealth service with home monitoring needs appointment scheduling (about 150 hours), telemedicine video sessions (about 160 hours), wearable data ingestion (about 180 hours) and a clinical alerting engine (about 150 hours): roughly 640 hours. A care team dashboard (about 150 hours) and consent and audit (about 60 hours) would be optional additions."
+  },
+  {
+    "id": "Q4",
+    "query": "Platform for an industrial plant that collects sensor readings, predicts equipment failures and shows live dashboards to operators.",
+    "relevant_budget_ids": [
+      "BUD-2024-013",
+      "BUD-2024-015"
+    ],
+    "why": "013 is the direct match; 015 shares telemetry ingestion and forecasting.",
+    "ground_truth": "An industrial predictive maintenance platform needs sensor telemetry ingestion (about 170 hours), predictive maintenance models (about 200 hours) and dashboard integration for operators (about 130 hours): roughly 500 hours in total."
+  },
+  {
+    "id": "Q5",
+    "query": "Backend that processes card payments in real time, detects fraud and reconciles settlements for merchants.",
+    "relevant_budget_ids": [
+      "BUD-2024-003"
+    ],
+    "why": "Only 003 is a payment gateway. Checkout components in online stores are a different, much smaller scope.",
+    "ground_truth": "A real-time card payments backend needs a payment gateway core (about 220 hours), real-time fraud detection (about 200 hours), settlement reconciliation (about 120 hours) and a merchant dashboard (about 60 hours): roughly 600 hours in total."
+  }
+]
