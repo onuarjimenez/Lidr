@@ -1,0 +1,6 @@
+.env
+evals/stress/fixtures/*.pdf
+.venv/
+__pycache__/
+.pytest_cache/
+

@@ -1,0 +1,35 @@
+
+=== Componente conocido: REST API development with JWT authentication for financial sector (432 ms)
+  #1    0.4050 budget_component  [Project: Mobile banking API with OAuth 2.0 authentication and PSD2 compliance] [Client sector: finance | Year: 2024 | M
+  #2    0.4659 budget_component  [Project: Mobile banking API with OAuth 2.0 authentication and PSD2 compliance] [Client sector: finance | Year: 2024 | M
+  #3    0.4922 budget_component  [Project: Mobile banking API with OAuth 2.0 authentication and PSD2 compliance] [Client sector: finance | Year: 2024 | M
+  #4    0.5052 budget_component  [Project: Mobile banking API with OAuth 2.0 authentication and PSD2 compliance] [Client sector: finance | Year: 2024 | M
+  #9    0.5184 budget_component  [Project: Real-time payments gateway with fraud detection and reconciliation] [Client sector: finance | Year: 2023 | Mai
+
+=== Reformulación semántica: secure backend service with token-based access control for banking applications (391 ms)
+  #1    0.4015 budget_component  [Project: Mobile banking API with OAuth 2.0 authentication and PSD2 compliance] [Client sector: finance | Year: 2024 | M
+  #2    0.4451 budget_component  [Project: Mobile banking API with OAuth 2.0 authentication and PSD2 compliance] [Client sector: finance | Year: 2024 | M
+  #3    0.4733 budget_component  [Project: Mobile banking API with OAuth 2.0 authentication and PSD2 compliance] [Client sector: finance | Year: 2024 | M
+  #4    0.5257 budget_component  [Project: Mobile banking API with OAuth 2.0 authentication and PSD2 compliance] [Client sector: finance | Year: 2024 | M
+  #9    0.5304 budget_component  [Project: Real-time payments gateway with fraud detection and reconciliation] [Client sector: finance | Year: 2023 | Mai
+
+=== Dominio distinto: mobile application for restaurant reservations (417 ms)
+  #24   0.5651 budget_component  [Project: Grocery delivery app with slot booking and route optimization] [Client sector: ecommerce | Year: 2024 | Main t
+  #31   0.5688 budget_component  [Project: Patient appointment and telemedicine platform with HL7/FHIR integration] [Client sector: healthcare | Year: 20
+  #26   0.5862 budget_component  [Project: Grocery delivery app with slot booking and route optimization] [Client sector: ecommerce | Year: 2024 | Main t
+  #25   0.6020 budget_component  [Project: Grocery delivery app with slot booking and route optimization] [Client sector: ecommerce | Year: 2024 | Main t
+  #4    0.6439 budget_component  [Project: Mobile banking API with OAuth 2.0 authentication and PSD2 compliance] [Client sector: finance | Year: 2024 | M
+
+=== Consulta ambigua: integration with external system (410 ms)
+  #45   0.5933 budget_component  [Project: Factory IoT telemetry and predictive maintenance system] [Client sector: industrial | Year: 2024 | Main tech: 
+  #37   0.5946 budget_component  [Project: Pharmacy inventory and prescription fulfillment system] [Client sector: healthcare | Year: 2023 | Main tech: j
+  #54   0.5980 budget_component  [Project: Decomposition of a monolithic core banking platform into domain services] [Client sector: finance | Year: 2024
+  #11   0.5983 budget_component  [Project: Real-time payments gateway with fraud detection and reconciliation] [Client sector: finance | Year: 2023 | Mai
+  #50   0.6125 budget_component  [Project: Energy grid monitoring and demand-response platform] [Client sector: industrial | Year: 2024 | Main tech: java
+
+=== Consulta muy específica: migration from monolith to microservices architecture using Kubernetes (421 ms)
+  #54   0.5618 budget_component  [Project: Decomposition of a monolithic core banking platform into domain services] [Client sector: finance | Year: 2024
+  #53   0.6213 budget_component  [Project: Decomposition of a monolithic core banking platform into domain services] [Client sector: finance | Year: 2024
+  #50   0.6656 budget_component  [Project: Energy grid monitoring and demand-response platform] [Client sector: industrial | Year: 2024 | Main tech: java
+  #48   0.6806 budget_component  [Project: Warehouse management system with automated guided vehicle coordination] [Client sector: industrial | Year: 202
+  #34   0.6857 budget_component  [Project: Remote patient monitoring with wearable data ingestion and alerts] [Client sector: healthcare | Year: 2024 | M
